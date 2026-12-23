@@ -1,0 +1,6 @@
+{
+  "name": "Clube Noite",
+  "description": "Balada social 3D em tempo real com pistas de dança, 3 cabines de DJ com telão de clipes, avatares personalizáveis, loja VIP, chat e animações em dupla.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
